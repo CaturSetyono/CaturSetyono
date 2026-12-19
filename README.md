@@ -5,7 +5,6 @@
 # Catur Setyono
 ![](https://komarev.com/ghpvc/?username=CaturSetyono&style=flat-square&color=6366f1)
 
-**Frontend Developer** · React.js · Tailwind CSS
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/catursetyono/)
 [![Email](https://img.shields.io/badge/-Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:catursetyono542@gmail.com)
